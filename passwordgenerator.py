@@ -28,7 +28,7 @@ random.shuffle(password)
 rd = " "
       
 print(password)    
-#limits the strength of the security
+#limits the strength of the security purpose
 
 for char in password:
     rd += char
